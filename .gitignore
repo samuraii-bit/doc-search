@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Тесты / кэши
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Локальное окружение (в репо только .env.example)
+.env
+
+# IDE / ОС
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Claude Code (локальные настройки и рабочие заметки)
+.claude/
+CLAUDE.md
+claude.md
